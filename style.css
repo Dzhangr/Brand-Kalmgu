@@ -10,9 +10,12 @@ body {
 
 .block-header {
     background-color: #567AC6;
+    background-image: url(./img/pattern/pattern.png);
+    background-repeat: repeat-x;
+    background-size: contain;
 }
 
-.block-header-title {
+.block-title {
     margin: 0;
     color: #FFFFFF;
     text-transform: uppercase;
