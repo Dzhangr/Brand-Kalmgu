@@ -1,0 +1,19 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Roboto", sans-serif;
+}
+
+.block {
+    padding: 20px;
+}
+
+.block-header {
+    background-color: #567AC6;
+}
+
+.block-header-title {
+    margin: 0;
+    color: #FFFFFF;
+    text-transform: uppercase;
+}
